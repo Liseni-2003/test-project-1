@@ -1,0 +1,44 @@
+body {
+    background: rgb(206, 199, 208)
+}
+
+.form-control:focus {
+    box-shadow: none;
+    border-color: #BA68C8
+}
+
+.profile-button {
+    background: rgb(58, 39, 120);
+    box-shadow: none;
+    border: none
+}
+
+.profile-button:hover {
+    background: #04616f;
+}
+
+.profile-button:focus {
+    background: #f9f5fa;
+    box-shadow: none
+}
+
+.profile-button:active {
+    background: #e0778b;
+    box-shadow: none
+}
+
+.back:hover {
+    color: #e5d1e9;
+    cursor: pointer
+}
+
+.labels {
+    font-size: 11px
+}
+
+.add-experience:hover {
+    background: #dec0e3;
+    color: #fff;
+    cursor: pointer;
+    border: solid 1px #BA68C8
+}
